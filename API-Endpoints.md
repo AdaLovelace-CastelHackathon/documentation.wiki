@@ -37,3 +37,68 @@
         </tr>
     </tbody>
 </table>
+
+<br/>
+<br/>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">School endpoints</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Endpoint</th>
+            <th>Method</th>
+            <th>Header</th>
+            <th>Body</th>
+            <th>Response</th>
+        </tr>
+        <tr>
+            <td>/api/schools</td>
+            <td>GET</td>
+            <td></td>
+            <td></td>
+            <td>[{id : int, name : string, children : array }, ...]</td>
+        </tr>
+        <tr>
+            <td>/api/schools/{id}</td>
+            <td>GET</td>
+            <td></td>
+            <td> </td>
+            <td>{id : int, name : string, children : array }</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">Child endpoints</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Endpoint</th>
+            <th>Method</th>
+            <th>Header</th>
+            <th>Body</th>
+            <th>Response</th>
+        </tr>
+        <tr>
+            <td>/api/children</td>
+            <td>POST</td>
+            <td></td>
+            <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
+            <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
+        </tr>
+        <tr>
+            <td>/parent/{parentId}</td>
+            <td>GET</td>
+            <td></td>
+            <td></td>
+            <td>[ {id : int, firstName : string, lastName : string, parent : ParentObj , school : SchoolObj } ]</td>
+        </tr>
+    </tbody>
+</table>
