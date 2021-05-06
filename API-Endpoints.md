@@ -116,7 +116,7 @@
 </tr>
 
 <tr>
-<td>/api/children/update/{id}</td>
+<td>/api/children/{id}</td>
 <td>PUT</td>
 <td></td>
 <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
