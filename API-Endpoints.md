@@ -116,6 +116,14 @@
 </tr>
 
 <tr>
+<td>/api/children/countIsSickAndIsContagiousBySchool/{schoolId}</td>
+<td>GET</td>
+<td></td>
+<td></td>
+<td>int</td>
+</tr>
+
+<tr>
 <td>/api/children/{id}</td>
 <td>PUT</td>
 <td></td>
