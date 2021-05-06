@@ -112,7 +112,14 @@
 <td>GET</td>
 <td></td>
 <td></td>
-<td>number</td>
+<td>int</td>
+</tr>
+
+<tr>
+<td>/api/children/update/{id}</td>
+<td>PUT</td>
+<td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
+<td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
 </tr>
 
     </tbody>
