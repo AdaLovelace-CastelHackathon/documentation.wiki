@@ -119,7 +119,7 @@
         </tr>
         <tr>
             <td>/api/parents/me</td>
-            <td>POST</td>
+            <td>GET</td>
             <td></td>
             <td></td>
             <td>{id : int, username : string, email : string}</td>
