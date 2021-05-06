@@ -90,8 +90,8 @@
             <td>/api/children</td>
             <td>POST</td>
             <td></td>
-            <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
-            <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
+            <td>{firstName : string, lastName : string, school : {id : int} }</td>
+            <td>{firstName : string, lastName : string, school : {id : int} }</td>
         </tr>
         <tr>
             <td>/api/children/parent/{parentId}</td>
