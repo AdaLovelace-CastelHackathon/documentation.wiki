@@ -94,11 +94,18 @@
             <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
         </tr>
         <tr>
-            <td>/parent/{parentId}</td>
+            <td>/api/children/parent/{parentId}</td>
             <td>GET</td>
             <td></td>
             <td></td>
             <td>[ {id : int, firstName : string, lastName : string, parent : ParentObj , school : SchoolObj } ]</td>
+        </tr>
+        <tr>
+            <td>/api/children/sick</td>
+            <td>GET</td>
+            <td></td>
+            <td></td>
+            <td>{contagious : int, sick : int, nonContagious : int}</td>
         </tr>
     </tbody>
 </table>
