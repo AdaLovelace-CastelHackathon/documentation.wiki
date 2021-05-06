@@ -107,6 +107,14 @@
             <td></td>
             <td>{contagious : int, sick : int, nonContagious : int}</td>
         </tr>
+<tr>
+<td>/api/children/countIsSickBySchool/{schoolId}</td>
+<td>GET</td>
+<td></td>
+<td></td>
+<td>number</td>
+</tr>
+
     </tbody>
 </table>
 
