@@ -1,0 +1,1 @@
+[open data école](https://data.montpellier3m.fr/dataset/lieux-denseignement-de-montpellier)
