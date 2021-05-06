@@ -124,12 +124,5 @@
             <td></td>
             <td>{id : int, username : string, email : string}</td>
         </tr>
-        <tr>
-            <td>/parent/{parentId}</td>
-            <td>GET</td>
-            <td></td>
-            <td></td>
-            <td>[ {id : int, firstName : string, lastName : string, parent : ParentObj , school : SchoolObj } ]</td>
-        </tr>
     </tbody>
 </table>
