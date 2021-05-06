@@ -102,3 +102,34 @@
         </tr>
     </tbody>
 </table>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">Parents endpoints</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Endpoint</th>
+            <th>Method</th>
+            <th>Header</th>
+            <th>Body</th>
+            <th>Response</th>
+        </tr>
+        <tr>
+            <td>/api/parents/me</td>
+            <td>POST</td>
+            <td></td>
+            <td></td>
+            <td>{id : int, username : string, email : string}</td>
+        </tr>
+        <tr>
+            <td>/parent/{parentId}</td>
+            <td>GET</td>
+            <td></td>
+            <td></td>
+            <td>[ {id : int, firstName : string, lastName : string, parent : ParentObj , school : SchoolObj } ]</td>
+        </tr>
+    </tbody>
+</table>
