@@ -118,6 +118,7 @@
 <tr>
 <td>/api/children/update/{id}</td>
 <td>PUT</td>
+<td></td>
 <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
 <td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
 </tr>
