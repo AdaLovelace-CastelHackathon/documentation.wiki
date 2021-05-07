@@ -124,11 +124,11 @@
 </tr>
 
 <tr>
-<td>/api/children/{id}</td>
+<td>/api/children/</td>
 <td>PUT</td>
 <td></td>
-<td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
-<td>{id : int, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
+<td>{id : int, isSick : boolean, isContagious : boolean }</td>
+<td>{id : int, isSick : boolean, isContagious : boolean, firstName : string, lastName : string, parent : { id : int }, school : {id : int} }</td>
 </tr>
 
     </tbody>
